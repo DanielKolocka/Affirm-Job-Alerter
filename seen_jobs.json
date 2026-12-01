@@ -224,10 +224,11 @@
     "8206243003",
     "8207048003",
     "8207671003",
-    "8213907003"
+    "8213907003",
+    "8219412003"
   ],
-  "last_alive": "2026-11-24",
-  "checks_since_heartbeat": 2,
+  "last_alive": "2026-12-01",
+  "checks_since_heartbeat": 3,
   "status_issue": 2,
   "last_heartbeat": "2026-11-29",
   "alerted_since_heartbeat": false
