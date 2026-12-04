@@ -237,13 +237,15 @@
     "8208590003",
     "8213907003",
     "8215380003",
+    "8218344003",
+    "8218346003",
     "8219412003",
     "8220084003",
     "8220089003",
     "8221921003"
   ],
   "last_alive": "2026-12-01",
-  "checks_since_heartbeat": 6,
+  "checks_since_heartbeat": 7,
   "status_issue": 2,
   "last_heartbeat": "2026-11-29",
   "alerted_since_heartbeat": true
