@@ -234,10 +234,12 @@
     "8207833003",
     "8207835003",
     "8207850003",
+    "8208526003",
     "8208580003",
     "8208590003",
     "8213907003",
     "8215380003",
+    "8215882003",
     "8216741003",
     "8216745003",
     "8216747003",
@@ -255,9 +257,9 @@
     "8222697003",
     "8222698003"
   ],
-  "last_alive": "2026-12-01",
-  "checks_since_heartbeat": 0,
+  "last_alive": "2026-12-08",
+  "checks_since_heartbeat": 1,
   "status_issue": 2,
   "last_heartbeat": "2026-12-07",
-  "alerted_since_heartbeat": false
+  "alerted_since_heartbeat": true
 }
