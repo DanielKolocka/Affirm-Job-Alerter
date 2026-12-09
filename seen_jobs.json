@@ -257,11 +257,12 @@
     "8222341003",
     "8222343003",
     "8222697003",
-    "8222698003"
+    "8222698003",
+    "8229177003"
   ],
   "last_alive": "2026-12-08",
-  "checks_since_heartbeat": 1,
+  "checks_since_heartbeat": 0,
   "status_issue": 2,
-  "last_heartbeat": "2026-12-08",
+  "last_heartbeat": "2026-12-09",
   "alerted_since_heartbeat": false
 }
