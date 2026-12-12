@@ -263,13 +263,16 @@
     "8222343003",
     "8222697003",
     "8222698003",
+    "8223054003",
+    "8223056003",
     "8227155003",
+    "8228810003",
     "8229177003",
     "8231488003",
     "8231491003"
   ],
   "last_alive": "2026-12-08",
-  "checks_since_heartbeat": 0,
+  "checks_since_heartbeat": 1,
   "status_issue": 2,
   "last_heartbeat": "2026-12-11",
   "alerted_since_heartbeat": false
