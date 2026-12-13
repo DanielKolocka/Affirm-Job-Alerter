@@ -272,7 +272,7 @@
     "8231491003"
   ],
   "last_alive": "2026-12-08",
-  "checks_since_heartbeat": 1,
+  "checks_since_heartbeat": 2,
   "status_issue": 2,
   "last_heartbeat": "2026-12-11",
   "alerted_since_heartbeat": false
