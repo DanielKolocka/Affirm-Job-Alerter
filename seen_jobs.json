@@ -269,10 +269,12 @@
     "8228810003",
     "8229177003",
     "8231488003",
-    "8231491003"
+    "8231491003",
+    "8233107003",
+    "8234567003"
   ],
-  "last_alive": "2026-12-08",
-  "checks_since_heartbeat": 1,
+  "last_alive": "2026-12-15",
+  "checks_since_heartbeat": 2,
   "status_issue": 2,
   "last_heartbeat": "2026-12-13",
   "alerted_since_heartbeat": false
