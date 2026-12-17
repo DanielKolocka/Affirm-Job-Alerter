@@ -281,12 +281,14 @@
     "8232058003",
     "8233107003",
     "8233602003",
+    "8233606003",
+    "8233608003",
     "8234567003",
     "8234753003",
     "8235893003"
   ],
   "last_alive": "2026-12-15",
-  "checks_since_heartbeat": 0,
+  "checks_since_heartbeat": 1,
   "status_issue": 2,
   "last_heartbeat": "2026-12-17",
   "alerted_since_heartbeat": false
