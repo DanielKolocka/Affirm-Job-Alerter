@@ -289,8 +289,8 @@
     "8238129003"
   ],
   "last_alive": "2026-12-15",
-  "checks_since_heartbeat": 3,
+  "checks_since_heartbeat": 0,
   "status_issue": 2,
-  "last_heartbeat": "2026-12-17",
+  "last_heartbeat": "2026-12-18",
   "alerted_since_heartbeat": false
 }
