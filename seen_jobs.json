@@ -296,10 +296,11 @@
     "8236615003",
     "8237191003",
     "8237469003",
-    "8238129003"
+    "8238129003",
+    "8240896003"
   ],
   "last_alive": "2026-12-22",
-  "checks_since_heartbeat": 2,
+  "checks_since_heartbeat": 3,
   "status_issue": 2,
   "last_heartbeat": "2026-12-27",
   "alerted_since_heartbeat": false
